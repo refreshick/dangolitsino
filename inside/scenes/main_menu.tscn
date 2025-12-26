@@ -1,0 +1,37 @@
+[gd_scene load_steps=2 format=3 uid="uid://dpcrfnk0uuhg4"]
+
+[ext_resource type="Texture2D" uid="uid://10b1fmc430ql" path="res://inside/sprites/Снимок экрана 2025-12-27 020107.png" id="1_wmcrx"]
+
+[node name="MainMenu" type="Node2D"]
+
+[node name="СнимокЭкрана20251227020107" type="Sprite2D" parent="."]
+position = Vector2(576, 328)
+texture = ExtResource("1_wmcrx")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+offset_left = 360.0
+offset_top = 32.0
+offset_right = 1128.0
+offset_bottom = 173.0
+theme_override_constants/separation = 24
+
+[node name="1" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "Start"
+
+[node name="2" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "Start"
+
+[node name="3" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "Start"
+
+[node name="Label" type="Label" parent="."]
+offset_left = 24.0
+offset_top = 16.0
+offset_right = 350.0
+offset_bottom = 185.0
+theme_override_font_sizes/font_size = 60
+text = "DAN ///////
+GOLITSINO"

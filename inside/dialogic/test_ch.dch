@@ -1,0 +1,30 @@
+{
+"@path": "res://addons/dialogic/Resources/character.gd",
+"@subpath": NodePath(""),
+&"_translation_id": "",
+&"color": Color(0, 0.8666667, 0.7529412, 1),
+&"custom_info": {
+"sound_mood_default": "",
+"sound_moods": {},
+"style": ""
+},
+&"default_portrait": "default_t",
+&"description": "",
+&"display_name": "Серега",
+&"mirror": false,
+&"nicknames": [""],
+&"offset": Vector2(0, 0),
+&"portraits": {
+"default_t": {
+"export_overrides": {
+"image": "\"res://inside/sprites/serega.png\""
+},
+"ignore_char_scale": false,
+"mirror": false,
+"offset": Vector2(500, 0),
+"scale": 1,
+"scene": ""
+}
+},
+&"scale": 1.0
+}

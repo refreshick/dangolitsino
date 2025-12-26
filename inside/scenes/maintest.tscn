@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://bp37hgeqytsby"]
+
+[ext_resource type="Script" uid="uid://e7a437t5gnuy" path="res://inside/scenes/maintest.gd" id="1_g5ipk"]
+[ext_resource type="Texture2D" uid="uid://dee27b3ribmly" path="res://ChatGPT Image 27 дек. 2025 г., 00_12_29.png" id="1_lw1pk"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_g5ipk")
+
+[node name="ChatGptImage27Дек_2025Г_,001229" type="Sprite2D" parent="."]
+position = Vector2(576, 324)
+scale = Vector2(0.75, 0.6328125)
+texture = ExtResource("1_lw1pk")

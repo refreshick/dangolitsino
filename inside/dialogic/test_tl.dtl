@@ -1,0 +1,12 @@
+join test_ch 1
+test_ch (default_t): Привет, Максис
+test_ch (default_t): ZZZZ Goida
+test_ch (default_t): Я - Сергей. Главный по диско элизузу, пиву "Кабан" и Воронежу
+test_ch (default_t): Ты кто ваще нахуй
+test_ch: test
+join arseniy_ch 2
+arseniy_ch: Доброе утро, Славяне
+join seva_ch 0
+seva_ch: Гитлер был не прав
+join vika_ch 3
+vika_ch: Да ага
